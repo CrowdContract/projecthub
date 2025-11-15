@@ -1,0 +1,21 @@
+node_modules/
+client/node_modules/
+server/uploads/*
+!server/uploads/.gitkeep
+.env
+server/.env
+client/.env
+client/dist/
+*.log
+
+# Extra MD files - not needed in repo
+THEME_IMPROVEMENTS.md
+FEATURES_TESTING_GUIDE.md
+AUTO_APPROVAL_FIX.md
+FIXES_APPLIED.md
+PROJECT_APPROVAL_GUIDE.md
+NEW_FEATURES.md
+QUICK_REFERENCE.md
+STATUS.md
+QUICKSTART.md
+SETUP.md

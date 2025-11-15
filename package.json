@@ -1,0 +1,41 @@
+{
+  "name": "projecthub",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server/server.js",
+    "seed": "node server/seedData.js",
+    "seed:users": "node server/seedUsers.js"
+  },
+  "author": "",
+  "type":"module",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cloudinary": "^2.9.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "express-fileupload": "^1.5.2",
+    "express-rate-limit": "^8.3.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.23.0",
+    "multer": "^2.1.1",
+    "nodemailer": "^8.0.2",
+    "axios": "^1.6.0",
+    "groq-sdk": "^0.3.0",
+    "@huggingface/inference": "^2.6.0",
+    "scikit-learn": "^0.1.0",
+    "ml-matrix": "^6.10.0",
+    "natural": "^6.5.0",
+    "pdf-parse": "^1.1.1",
+    "mammoth": "^1.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
