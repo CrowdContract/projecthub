@@ -2,214 +2,214 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Educational Project Management System Design System */
-
 @layer base {
   :root {
-    /* Main backgrounds */
-    --background: 248 250 252; /* slate-50 */
-    --foreground: 215 28% 17%; /* slate-800 */
-    
-    /* Educational color palette */
-    --primary: 217 91% 60%; /* blue-500 - educational blue */
-    --primary-light: 213 97% 87%; /* blue-200 */
-    --primary-dark: 217 91% 45%; /* blue-600 */
-    --primary-foreground: 0 0% 100%; /* white */
-    
-    --secondary: 142 76% 36%; /* green-600 - success/complete */
-    --secondary-light: 142 69% 58%; /* green-500 */
-    --secondary-foreground: 0 0% 100%; /* white */
-    
-    --accent: 47 96% 53%; /* yellow-400 - warnings/pending */
-    --accent-light: 48 96% 89%; /* yellow-100 */
-    --accent-foreground: 215 28% 17%; /* slate-800 */
-    
-    --danger: 0 84% 60%; /* red-500 */
-    --danger-light: 0 93% 94%; /* red-50 */
-    --danger-foreground: 0 0% 100%; /* white */
-    
-    /* Card and surface colors */
-    --card: 0 0% 100%; /* white */
-    --card-foreground: 215 28% 17%; /* slate-800 */
-    --card-border: 214 32% 91%; /* slate-200 */
-    
-    /* Input and form colors */
-    --input: 0 0% 100%; /* white */
-    --input-border: 214 32% 91%; /* slate-200 */
-    --input-focus: 217 91% 60%; /* blue-500 */
-    
-    /* Text hierarchy */
-    --text-primary: 215 28% 17%; /* slate-800 */
-    --text-secondary: 215 20% 65%; /* slate-500 */
-    --text-muted: 215 16% 47%; /* slate-600 */
-    
-    /* Sidebar colors */
-    --sidebar-bg: 0 0% 100%; /* white */
-    --sidebar-border: 214 32% 91%; /* slate-200 */
-    --sidebar-hover: 214 32% 96%; /* slate-100 */
-    --sidebar-active: 213 97% 87%; /* blue-200 */
-    
-    /* Status colors */
-    --status-pending: 47 96% 53%; /* yellow-400 */
-    --status-approved: 142 76% 36%; /* green-600 */
-    --status-rejected: 0 84% 60%; /* red-500 */
-    --status-completed: 142 76% 36%; /* green-600 */
-    
-    /* Shadows and borders */
-    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
-    
-    --radius: 0.5rem;
-    --radius-sm: 0.25rem;
-    --radius-lg: 0.75rem;
-
-    --sidebar-background: 0 0% 98%;
-
+    --background: 248 250 252;
+    --foreground: 15 23 42;
+    --card: 255 255 255;
+    --card-foreground: 15 23 42;
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 142 76% 36%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 47 96% 53%;
+    --accent-foreground: 15 23 42;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --muted: 214 32% 91%;
+    --muted-foreground: 215 16% 47%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 217 91% 60%;
+    --radius: 0.75rem;
+    --sidebar-background: 0 0% 100%;
     --sidebar-foreground: 240 5.3% 26.1%;
-
     --sidebar-primary: 240 5.9% 10%;
-
     --sidebar-primary-foreground: 0 0% 98%;
-
     --sidebar-accent: 240 4.8% 95.9%;
-
     --sidebar-accent-foreground: 240 5.9% 10%;
-
     --sidebar-border: 220 13% 91%;
-
     --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* Neumorphism light */
+    --neu-bg: #e8edf5;
+    --neu-shadow-light: #ffffff;
+    --neu-shadow-dark: #c8cfd9;
+  }
+
+  .dark {
+    --background: 222 47% 7%;
+    --foreground: 226 100% 97%;
+    --card: 222 47% 11%;
+    --card-foreground: 226 100% 97%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 142 76% 36%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 47 96% 53%;
+    --accent-foreground: 15 23 42;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --muted: 222 47% 18%;
+    --muted-foreground: 215 20% 65%;
+    --border: 222 47% 18%;
+    --input: 222 47% 18%;
+    --ring: 217 91% 60%;
+    --sidebar-background: 222 47% 9%;
+    --sidebar-foreground: 226 100% 97%;
+    --sidebar-primary: 217 91% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 47% 14%;
+    --sidebar-accent-foreground: 226 100% 97%;
+    --sidebar-border: 222 47% 18%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* Neumorphism dark */
+    --neu-bg: #0d1829;
+    --neu-shadow-light: #162035;
+    --neu-shadow-dark: #060e1a;
   }
 }
 
 @layer base {
-  * {
-    @apply border-slate-200;
-  }
-
+  * { @apply border-border; }
   body {
-    @apply bg-slate-50 text-slate-800 font-sans;
+    @apply bg-[#e8edf5] dark:bg-[#0b1120] text-slate-800 dark:text-slate-100 font-sans transition-colors duration-300;
   }
 }
 
 @layer components {
-  /* Button Components */
-  .btn-primary {
-    @apply bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition-colors duration-200 font-medium;
-  }
-  
-  .btn-secondary {
-    @apply bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors duration-200 font-medium;
-  }
-  
-  .btn-outline {
-    @apply border-2 border-blue-500 text-blue-500 px-4 py-2 rounded-lg hover:bg-blue-50 transition-colors duration-200 font-medium;
-  }
-  
-  .btn-danger {
-    @apply bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600 transition-colors duration-200 font-medium;
-  }
-  
-  .btn-small {
-    @apply px-3 py-1.5 text-sm;
-  }
-  
-  /* Card Components */
+
+  /* ===== NEUMORPHISM CARD ===== */
   .card {
-    @apply bg-white rounded-lg shadow-sm border border-slate-200 p-6;
+    @apply rounded-2xl p-6 transition-all duration-300;
+    background: var(--neu-bg);
+    box-shadow:
+      6px 6px 14px var(--neu-shadow-dark),
+      -6px -6px 14px var(--neu-shadow-light);
   }
-  
+
+  .card:hover {
+    box-shadow:
+      8px 8px 18px var(--neu-shadow-dark),
+      -8px -8px 18px var(--neu-shadow-light);
+  }
+
   .card-header {
-    @apply border-b border-slate-200 pb-4 mb-4;
+    @apply border-b border-slate-200/60 dark:border-white/10 pb-4 mb-4;
   }
-  
   .card-title {
-    @apply text-lg font-semibold text-slate-800;
+    @apply text-lg font-semibold text-slate-800 dark:text-slate-100;
   }
-  
   .card-subtitle {
-    @apply text-sm text-slate-600 mt-1;
+    @apply text-sm text-slate-500 dark:text-slate-400 mt-1;
   }
-  
-  /* Input Components */
+
+  /* ===== NEUMORPHISM INSET (pressed) ===== */
+  .neu-inset {
+    @apply rounded-2xl transition-all duration-300;
+    background: var(--neu-bg);
+    box-shadow:
+      inset 4px 4px 10px var(--neu-shadow-dark),
+      inset -4px -4px 10px var(--neu-shadow-light);
+  }
+
+  /* ===== INPUTS ===== */
+  .input-field {
+    @apply w-full px-4 py-2.5 rounded-xl text-slate-800 dark:text-slate-100 placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none transition-all duration-200;
+    background: var(--neu-bg);
+    box-shadow:
+      inset 3px 3px 8px var(--neu-shadow-dark),
+      inset -3px -3px 8px var(--neu-shadow-light);
+    border: none;
+  }
+  .input-field:focus {
+    box-shadow:
+      inset 3px 3px 8px var(--neu-shadow-dark),
+      inset -3px -3px 8px var(--neu-shadow-light),
+      0 0 0 2px rgba(99, 102, 241, 0.4),
+      0 0 16px rgba(99, 102, 241, 0.15);
+  }
+
+  /* legacy */
   .input {
-    @apply w-full px-3 py-2 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+    @apply input-field;
   }
-  
-  .input-error {
-    @apply border-red-300 focus:ring-red-500;
-  }
-  
   .label {
-    @apply block text-sm font-medium text-slate-700 mb-2;
+    @apply block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-1.5;
   }
-  
-  /* Table Components */
-  .table {
-    @apply w-full bg-white rounded-lg overflow-hidden shadow-sm border border-slate-200;
+
+  /* ===== BUTTONS ===== */
+  .btn-primary {
+    @apply px-4 py-2 rounded-xl font-medium text-white transition-all duration-200 active:scale-95;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4), 4px 4px 10px var(--neu-shadow-dark), -2px -2px 8px var(--neu-shadow-light);
   }
-  
-  .table-header {
-    @apply bg-slate-50 border-b border-slate-200;
+  .btn-primary:hover {
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.55), 4px 4px 10px var(--neu-shadow-dark), -2px -2px 8px var(--neu-shadow-light);
   }
-  
-  .table-row {
-    @apply border-b border-slate-100 hover:bg-slate-50 transition-colors duration-150;
+
+  .btn-secondary {
+    @apply px-4 py-2 rounded-xl font-medium text-white transition-all duration-200 active:scale-95;
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    box-shadow: 0 4px 15px rgba(34, 197, 94, 0.4), 4px 4px 10px var(--neu-shadow-dark), -2px -2px 8px var(--neu-shadow-light);
   }
-  
-  .table-cell {
-    @apply px-6 py-4 text-sm;
+
+  .btn-danger {
+    @apply px-4 py-2 rounded-xl font-medium text-white transition-all duration-200 active:scale-95;
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.4), 4px 4px 10px var(--neu-shadow-dark), -2px -2px 8px var(--neu-shadow-light);
   }
-  
-  .table-header-cell {
-    @apply px-6 py-3 text-left text-xs font-medium text-slate-500 uppercase tracking-wider;
+
+  .btn-outline {
+    @apply px-4 py-2 rounded-xl font-medium text-indigo-600 dark:text-indigo-400 transition-all duration-200 active:scale-95;
+    background: var(--neu-bg);
+    box-shadow: 4px 4px 10px var(--neu-shadow-dark), -4px -4px 10px var(--neu-shadow-light);
   }
-  
-  /* Status Badges */
+  .btn-outline:hover {
+    box-shadow: 0 0 12px rgba(99, 102, 241, 0.3), 4px 4px 10px var(--neu-shadow-dark), -4px -4px 10px var(--neu-shadow-light);
+  }
+
+  /* ===== BADGES ===== */
   .badge {
     @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
   }
-  
-  .badge-pending {
-    @apply bg-yellow-100 text-yellow-800;
+  .badge-pending  { @apply bg-yellow-100 dark:bg-yellow-900/40 text-yellow-800 dark:text-yellow-300; }
+  .badge-approved { @apply bg-green-100 dark:bg-green-900/40 text-green-800 dark:text-green-300; }
+  .badge-rejected { @apply bg-red-100 dark:bg-red-900/40 text-red-800 dark:text-red-300; }
+  .badge-completed{ @apply bg-blue-100 dark:bg-blue-900/40 text-blue-800 dark:text-blue-300; }
+
+  /* ===== GLOW UTILITIES ===== */
+  .glow-blue   { box-shadow: 0 0 20px rgba(99, 102, 241, 0.35), 0 0 40px rgba(99, 102, 241, 0.15); }
+  .glow-purple { box-shadow: 0 0 20px rgba(168, 85, 247, 0.35), 0 0 40px rgba(168, 85, 247, 0.15); }
+  .glow-green  { box-shadow: 0 0 20px rgba(34, 197, 94, 0.35), 0 0 40px rgba(34, 197, 94, 0.15); }
+  .glow-red    { box-shadow: 0 0 20px rgba(239, 68, 68, 0.35), 0 0 40px rgba(239, 68, 68, 0.15); }
+  .glow-amber  { box-shadow: 0 0 20px rgba(245, 158, 11, 0.35), 0 0 40px rgba(245, 158, 11, 0.15); }
+
+  /* ===== SKELETON ===== */
+  .skeleton {
+    @apply animate-pulse rounded-lg;
+    background: linear-gradient(90deg, var(--neu-shadow-dark) 25%, var(--neu-shadow-light) 50%, var(--neu-shadow-dark) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
   }
-  
-  .badge-approved {
-    @apply bg-green-100 text-green-800;
-  }
-  
-  .badge-rejected {
-    @apply bg-red-100 text-red-800;
-  }
-  
-  .badge-completed {
-    @apply bg-green-100 text-green-800;
-  }
-  
-  /* Navigation */
+
+  /* ===== NAV ===== */
   .nav-link {
-    @apply flex items-center px-4 py-2 text-slate-700 hover:bg-slate-100 hover:text-blue-600 transition-all duration-200 rounded-lg;
+    @apply flex items-center px-4 py-2 text-slate-700 dark:text-slate-300 rounded-xl transition-all duration-200;
   }
-  
+  .nav-link:hover {
+    background: var(--neu-bg);
+    box-shadow: 3px 3px 8px var(--neu-shadow-dark), -3px -3px 8px var(--neu-shadow-light);
+  }
   .nav-link-active {
-    @apply bg-blue-100 text-blue-700 font-medium;
+    @apply text-indigo-600 dark:text-indigo-400 font-medium;
+    background: var(--neu-bg);
+    box-shadow: inset 3px 3px 8px var(--neu-shadow-dark), inset -3px -3px 8px var(--neu-shadow-light);
   }
-  
-  /* Modal */
-  .modal-overlay {
-    @apply fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50;
-  }
-  
-  .modal-content {
-    @apply bg-white rounded-lg shadow-lg max-w-md w-full mx-4;
-  }
-  
-  /* Animations */
-  .fade-in {
-    @apply animate-in fade-in duration-200;
-  }
-  
-  .slide-in {
-    @apply animate-in slide-in-from-right duration-300;
-  }
+}
+
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
 }

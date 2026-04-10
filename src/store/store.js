@@ -8,6 +8,7 @@ import projectReducer from "./slices/projectSlice";
 import requestReducer from "./slices/requestSlice";
 import studentReducer from "./slices/studentSlice";
 import teacherReducer from "./slices/teacherSlice";
+import aiReducer from "./slices/aiSlice";
 
 export const store = configureStore({
   reducer: {
@@ -15,10 +16,11 @@ export const store = configureStore({
     popup: popupReducer,
     admin: adminReducer,
     deadline: deadlineReducer,
-    notification: notificationReducer,
+    notifications: notificationReducer,
     project: projectReducer,
     request: requestReducer,
     student: studentReducer,
     teacher: teacherReducer,
+    ai: aiReducer,
   },
 });
