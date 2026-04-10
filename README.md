@@ -1,6 +1,6 @@
 # ProjectHub
 
-A full-stack project management system built for academic institutions to manage final year projects, supervision requests, and file submissions between students, teachers, and administrators.
+A full-stack project management system built for academic institutions to manage year wise projects supervision requests, and file submissions between students, teachers, and administrators.
 
 ## Tech Stack
 
